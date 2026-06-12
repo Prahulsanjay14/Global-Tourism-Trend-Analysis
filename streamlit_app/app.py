@@ -51,7 +51,7 @@ st.markdown("""
 # ── Load data ──────────────────────────────────────────────────────────────────
 @st.cache_data
 def load_data():
-    df = pd.read_csv("../data/global_tourism_150k.csv")
+    df = pd.read_csv("data/global_tourism_150k.csv")
     return df
 
 df = load_data()
