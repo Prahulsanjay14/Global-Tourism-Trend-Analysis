@@ -1,0 +1,18 @@
+# Compile the MapReduce job (run inside VM where Hadoop is installed)
+javac -classpath $(hadoop classpath) -d build src/Driver.java src/TourismMapper.java src/TourismReducer.java
+
+# Package into a JAR
+jar -cvf tourism.jar -C build .
+
+# Put dataset into HDFS
+hdfs dfs -mkdir -p /tourism/input
+hdfs dfs -put ../data/global_tourism_150k.csv /tourism/input
+
+# Run the job
+hadoop jar tourism.jar Driver /tourism/input /tourism/output
+
+# View results
+hdfs dfs -cat /tourism/output/part-r-00000
+
+# Copy results to local output folder
+hdfs dfs -get /tourism/output/part-r-00000 output/
