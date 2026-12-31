@@ -62,8 +62,6 @@ Global-Tourism-Trend-Analysis/
 ├── output/
 │   └── tourism_output.csv
 │
-├── screenshots/
-│
 ├── requirements.txt
 ├── README.md
 └── .gitignore
