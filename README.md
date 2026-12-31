@@ -107,17 +107,3 @@ streamlit run app.py
 | Italy   | 397,665 |
 | Japan   | 400,104 |
 
-## Screenshots
-
-Add dashboard screenshots to the `screenshots/` folder and reference them here.
-
-## Upload to GitHub
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Global Tourism Trend Analysis"
-git branch -M main
-git remote add origin <your-repository-link>
-git push -u origin main
-```
