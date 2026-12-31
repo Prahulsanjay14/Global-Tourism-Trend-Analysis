@@ -1,3 +1,5 @@
+![Global Tourism Trend Analysis Architecture](preview_02_tourism.png)
+
 # 🌍 Global Tourism Trend Analysis
 
 Analysis of international tourism data across 20 countries and 7 regions (2000–2025, 150,000 records) using **Hadoop MapReduce** for big-data processing and an interactive **Streamlit + Plotly** dashboard for visualization.
